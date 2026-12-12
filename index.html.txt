@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STYLE HUB | Fashion Store</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    height: 480px;
+    background: linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.35)
+    ), url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400')
+    center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #d6a85c;
+    color: #111;
+    padding: 13px 30px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 32px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    text-align: center;
+    background: #f7f7f7;
+    padding-bottom: 20px;
+}
+
+.product img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product h3 {
+    margin: 15px 0 8px;
+}
+
+.product p {
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.product button {
+    background: #111;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    cursor: pointer;
+}
+
+.about {
+    background: #f5f1eb;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+#cart {
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">STYLE HUB</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#shop">Cart 🛒 <span id="cart">0</span></a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>WEAR YOUR STYLE</h1>
+    <p>Discover Your Perfect Fashion</p>
+    <a href="#shop" class="btn">SHOP NOW</a>
+</div>
+
+<section id="shop">
+    <h2 class="section-title">OUR COLLECTION</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500">
+            <h3>Classic T-Shirt</h3>
+            <p>LKR 2,500</p>
+            <button onclick="addCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=500">
+            <h3>Denim Jeans</h3>
+            <p>LKR 4,500</p>
+            <button onclick="addCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500">
+            <h3>Fashion Jacket</h3>
+            <p>LKR 6,500</p>
+            <button onclick="addCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500">
+            <h3>Women's Fashion</h3>
+            <p>LKR 3,500</p>
+            <button onclick="addCart()">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">ABOUT OUR BRAND</h2>
+    <p>
+        Welcome to STYLE HUB! We bring you the latest fashion trends
+        with premium quality, affordable prices and unique styles.
+        Express yourself through fashion.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">CONTACT US</h2>
+    <p>Have questions? Contact our team!</p>
+    <p>Email: yourbusiness@email.com</p>
+    <p>Phone: +94 XX XXX XXXX</p>
+</section>
+
+<footer>
+    <p>© 2026 STYLE HUB. All Rights Reserved.</p>
+</footer>
+
+<script>
+let cartCount = 0;
+
+function addCart() {
+    cartCount++;
+    document.getElementById("cart").innerText = cartCount;
+    alert("Product added to cart!");
+}
+</script>
+
+</body>
+</html>
